@@ -1,0 +1,178 @@
+/* Smart AI Silage Quality System - Farmer High-Contrast UI Stylesheet */
+
+/* Global container styling */
+.stApp {
+    background-color: #0A0D12 !important;
+    color: #F3F4F6 !important;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Sidebar styling */
+section[data-testid="stSidebar"] {
+    background-color: #111620 !important;
+    border-right: 1px solid #232B3B !important;
+}
+
+section[data-testid="stSidebar"] * {
+    color: #E5E7EB !important;
+}
+
+/* Hero Title & Headers */
+.hero-container {
+    background: linear-gradient(135deg, #131E17 0%, #172B1E 100%);
+    border: 1px solid #2D5A3A;
+    border-radius: 16px;
+    padding: 1.8rem 2rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.hero-badge {
+    display: inline-block;
+    background: #1B4D2B;
+    color: #4ADE80 !important;
+    font-size: 0.82rem;
+    font-weight: 700;
+    padding: 0.3rem 0.8rem;
+    border-radius: 9999px;
+    margin-bottom: 0.7rem;
+    letter-spacing: 0.5px;
+    border: 1px solid #22C55E;
+}
+
+.hero-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    color: #FFFFFF !important;
+    margin-bottom: 0.4rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.05rem;
+    color: #9CA3AF !important;
+    margin-bottom: 0;
+    line-height: 1.5;
+}
+
+/* Status Result Banners */
+.result-banner {
+    border-radius: 14px;
+    padding: 1.4rem 1.6rem;
+    margin-top: 1rem;
+    margin-bottom: 1.4rem;
+    border-left: 8px solid;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+.banner-good {
+    background: linear-gradient(135deg, #0A2617 0%, #0E3821 100%) !important;
+    border-color: #22C55E !important;
+}
+.banner-good .banner-title { color: #4ADE80 !important; font-size: 1.5rem; font-weight: 800; }
+.banner-good .banner-sub { color: #A7F3D0 !important; font-size: 0.95rem; margin-top: 0.3rem; }
+
+.banner-avg {
+    background: linear-gradient(135deg, #2D1E05 0%, #3D2908 100%) !important;
+    border-color: #F59E0B !important;
+}
+.banner-avg .banner-title { color: #FBBF24 !important; font-size: 1.5rem; font-weight: 800; }
+.banner-avg .banner-sub { color: #FDE68A !important; font-size: 0.95rem; margin-top: 0.3rem; }
+
+.banner-poor {
+    background: linear-gradient(135deg, #2D0B0B 0%, #3D1010 100%) !important;
+    border-color: #EF4444 !important;
+}
+.banner-poor .banner-title { color: #F87171 !important; font-size: 1.5rem; font-weight: 800; }
+.banner-poor .banner-sub { color: #FECACA !important; font-size: 0.95rem; margin-top: 0.3rem; }
+
+/* Metric and Indicator Cards */
+.metric-card {
+    background-color: #141A24 !important;
+    border: 1px solid #232D3F !important;
+    border-radius: 12px;
+    padding: 1.2rem;
+    text-align: center;
+    margin-bottom: 0.9rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+.metric-card-val {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #FFFFFF !important;
+    display: block;
+}
+
+.metric-card-lbl {
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #9CA3AF !important;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-top: 0.2rem;
+    display: block;
+}
+
+/* Alert Boxes */
+.alert-card-danger {
+    background-color: #2D0F0F !important;
+    border: 1.5px solid #EF4444 !important;
+    border-radius: 12px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 1.2rem;
+}
+
+.alert-card-warning {
+    background-color: #2D200A !important;
+    border: 1.5px solid #F59E0B !important;
+    border-radius: 12px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 1.2rem;
+}
+
+.alert-title {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+}
+
+/* History Card */
+.history-card {
+    background-color: #141A24 !important;
+    border: 1px solid #232D3F !important;
+    border-radius: 12px;
+    padding: 1.2rem 1.4rem;
+    margin-bottom: 1rem;
+    transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.history-card:hover {
+    border-color: #3B82F6 !important;
+}
+
+/* Streamlit Button Styling */
+div.stButton > button {
+    border-radius: 10px !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 0.6rem 1.2rem !important;
+    transition: all 0.2s ease !important;
+}
+
+div.stButton > button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+/* Expander & Tabs */
+div[data-testid="stExpander"] {
+    background-color: #121822 !important;
+    border: 1px solid #232D3F !important;
+    border-radius: 10px;
+    margin-bottom: 0.8rem;
+}
+
+div[data-testid="stExpander"] * {
+    color: #F3F4F6 !important;
+}

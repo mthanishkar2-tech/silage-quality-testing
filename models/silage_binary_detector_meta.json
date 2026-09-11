@@ -1,0 +1,12 @@
+{
+  "classes": [
+    "not_silage",
+    "silage"
+  ],
+  "class_to_idx": {
+    "not_silage": 0,
+    "silage": 1
+  },
+  "accuracy": 1.0,
+  "architecture": "MobileNetV2"
+}

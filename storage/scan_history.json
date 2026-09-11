@@ -1,0 +1,77 @@
+[
+  {
+    "scan_id": "SIL-001",
+    "timestamp": "2026-09-10T23:19:16.858261",
+    "date_str": "10 Sep 2026",
+    "time_str": "11:19 PM",
+    "feed_type": "Corn / Maize Silage",
+    "quality_grade": "Good",
+    "confidence_pct": 44.5,
+    "probabilities": {
+      "Good": 44.5,
+      "Average": 27.7,
+      "Poor": 27.8
+    },
+    "mold_proxy_score": 1.0,
+    "visual_indicators": {
+      "leaf_tissue_pct": 66.1,
+      "grain_kernel_pct": 0.0,
+      "browning_decay_pct": 15.8,
+      "mold_surface_pct": 0.6
+    },
+    "adulteration": "Urea: Negative | Sand: 8.1mm",
+    "advisory_summary": "Visual characteristics are consistent with properly preserved silage. Low surface discoloration.",
+    "orig_image_file": "SIL-001_orig.jpg",
+    "gradcam_image_file": "SIL-001_gradcam.jpg"
+  },
+  {
+    "scan_id": "SIL-2026-002",
+    "timestamp": "2026-09-10T23:41:42.327355",
+    "date_str": "10 Sep 2026",
+    "time_str": "11:41 PM",
+    "feed_type": "Corn / Maize Silage",
+    "quality_grade": "Good",
+    "confidence_pct": 92.5,
+    "probabilities": {
+      "Good": 92.5,
+      "Average": 3.7,
+      "Poor": 3.8
+    },
+    "mold_proxy_score": 1.2,
+    "visual_indicators": {
+      "leaf_tissue_pct": 4.2,
+      "grain_kernel_pct": 15.2,
+      "browning_decay_pct": 20.6,
+      "mold_surface_pct": 2.9
+    },
+    "adulteration": "Urea: Negative | Sand: 1.2mm",
+    "advisory_summary": "High-quality silage with healthy fermentation. Safe for direct feeding.",
+    "orig_image_file": "SIL-2026-002_orig.jpg",
+    "gradcam_image_file": "SIL-2026-002_gradcam.jpg"
+  },
+  {
+    "scan_id": "SIL-2026-003",
+    "timestamp": "2026-09-10T23:46:20.120795",
+    "date_str": "10 Sep 2026",
+    "time_str": "11:46 PM",
+    "feed_type": "Corn / Maize Silage",
+    "quality_grade": "Good",
+    "confidence_pct": 97.4,
+    "probabilities": {
+      "Good": 97.4,
+      "Average": 1.5,
+      "Poor": 1.1
+    },
+    "mold_proxy_score": 1.0,
+    "visual_indicators": {
+      "leaf_tissue_pct": 0.0,
+      "grain_kernel_pct": 36.5,
+      "browning_decay_pct": 20.0,
+      "mold_surface_pct": 3.1
+    },
+    "adulteration": "Urea: Negative | Sand: 1.0mm",
+    "advisory_summary": "High-quality silage with healthy fermentation. Safe for direct feeding.",
+    "orig_image_file": "SIL-2026-003_orig.jpg",
+    "gradcam_image_file": "SIL-2026-003_gradcam.jpg"
+  }
+]
