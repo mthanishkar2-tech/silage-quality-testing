@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.venv/
+env/
+.env
+.pytest_cache/
+
+# Private keys & certificates
+certs/cert.pem
+certs/key.pem
+*.key
+*.pem
+
+# Large model weights & datasets (preserved locally)
+models/offline_llm/
+*.safetensors
+*.pt
+*.pth
+silage_detector_dataset/
+
+# Generated runtime & evaluation outputs
+storage/images/
+results/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+storage/batches.json
+storage/scan_history.json

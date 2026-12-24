@@ -1,0 +1,65 @@
+﻿{
+  "seed": 42,
+  "split_method": "Stratified Parent-grouped split (zero crop leakage across splits, balanced 1:1:1 grades in test and val)",
+  "total_images": 800,
+  "splits": {
+    "train": {
+      "count": 550,
+      "class_distribution": {
+        "not_silage": 270,
+        "silage": 280
+      },
+      "silage_grades": {
+        "good silage": 100,
+        "poor silage": 100,
+        "average silage": 80
+      }
+    },
+    "val": {
+      "count": 130,
+      "class_distribution": {
+        "not_silage": 70,
+        "silage": 60
+      },
+      "silage_grades": {
+        "average silage": 20,
+        "poor silage": 20,
+        "good silage": 20
+      }
+    },
+    "test": {
+      "count": 120,
+      "class_distribution": {
+        "not_silage": 60,
+        "silage": 60
+      },
+      "silage_grades": {
+        "average silage": 20,
+        "poor silage": 20,
+        "good silage": 20
+      }
+    }
+  },
+  "silage_parent_groups": {
+    "total_parents": 20,
+    "train_parents": 14,
+    "val_parents": 3,
+    "test_parents": 3
+  },
+  "leakage_check": {
+    "train_val_silage_leakage": 0,
+    "train_test_silage_leakage": 0,
+    "val_test_silage_leakage": 0,
+    "status": "CLEAN"
+  },
+  "visual_grade_labels": {
+    "source": "silage_image_nutritional_dataset.csv",
+    "label_origin": "Project-team visual annotation (NOT laboratory-validated)",
+    "distribution": {
+      "good silage": 140,
+      "average silage": 120,
+      "poor silage": 140
+    }
+  },
+  "scientific_disclaimer": "Smart Silage performs optical visual screening of surface condition and mold indicators. Chemical parameters (pH, crude protein, moisture, mycotoxins) require physical laboratory testing."
+}

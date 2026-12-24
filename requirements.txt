@@ -1,0 +1,21 @@
+﻿# Core web UI & CV / DL runtime
+streamlit>=1.63.0
+torch>=2.14.0
+torchvision>=0.29.0
+numpy>=2.4.6
+pillow>=12.3.0
+opencv-python>=4.10.0
+pandas>=3.0.5
+
+# Offline LLM & RAG dependencies
+transformers>=5.17.0
+safetensors>=0.8.0
+accelerate>=1.15.0
+
+# Offline & multilingual voice dependencies
+pyttsx3>=2.99
+gTTS>=2.5.4
+openai-whisper>=20250625
+
+# Testing
+pytest>=9.1.1
